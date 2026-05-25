@@ -29,7 +29,10 @@ Decimal phases appear between their surrounding integers in numeric order.
   2. `doc_chunks` table exists with all required columns including `embedding vector(1536)`
   3. HNSW index on the embedding column using `vector_cosine_ops` is confirmed present
   4. A test row can be inserted and retrieved by cosine similarity query
-**Plans**: TBD
+**Plans:** 1 plan
+
+Plans:
+- [ ] 01-01-PLAN.md -- Bootstrap project, Docker container, schema, HNSW index, and verify-db smoke test
 
 ### Phase 2: Ingestion Pipeline
 **Goal**: Running `uv run ingest-docs` crawls all docs.anthropic.com pages, chunks by heading, embeds via OpenAI, and populates pgvector — and the operation is idempotent
@@ -76,7 +79,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Foundation | 0/? | Not started | - |
+| 1. Foundation | 0/1 | Planning complete | - |
 | 2. Ingestion Pipeline | 0/? | Not started | - |
 | 3. MCP Query Server | 0/? | Not started | - |
 | 4. Developer Experience | 0/? | Not started | - |
