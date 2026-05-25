@@ -13,7 +13,7 @@ Build a local pipeline that crawls docs.anthropic.com, chunks content by heading
 
 Decimal phases appear between their surrounding integers in numeric order.
 
-- [ ] **Phase 1: Foundation** - pgvector database container running with schema and HNSW index initialized
+- [x] **Phase 1: Foundation** - pgvector database container running with schema and HNSW index initialized (completed 2026-05-25)
 - [ ] **Phase 2: Ingestion Pipeline** - Full crawl-chunk-embed-store pipeline executable from a single CLI command
 - [ ] **Phase 3: MCP Query Server** - fastmcp server exposing `query_docs` tool over stdio transport
 - [ ] **Phase 4: Developer Experience** - Single startup script, registration instructions, and env documentation
@@ -33,10 +33,10 @@ Decimal phases appear between their surrounding integers in numeric order.
   3. HNSW index on the embedding column using `vector_cosine_ops` is confirmed present
   4. A test row can be inserted and retrieved by cosine similarity query
 
-**Plans:** 1 plan
+**Plans:** 1/1 plans complete
 Plans:
 
-- [ ] 01-01-PLAN.md -- Bootstrap project, Docker container, schema, HNSW index, and verify-db smoke test
+- [x] 01-01-PLAN.md -- Bootstrap project, Docker container, schema, HNSW index, and verify-db smoke test
 
 ### Phase 2: Ingestion Pipeline
 
@@ -92,7 +92,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Foundation | 0/1 | Planning complete | - |
+| 1. Foundation | 1/1 | Complete   | 2026-05-25 |
 | 2. Ingestion Pipeline | 0/? | Not started | - |
 | 3. MCP Query Server | 0/? | Not started | - |
 | 4. Developer Experience | 0/? | Not started | - |
